@@ -1,0 +1,4 @@
+codename
+mysql-connector-python
+python-dotenv
+

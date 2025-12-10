@@ -1,0 +1,16 @@
+services:
+  backup-worker:
+    build: .
+    container_name: backup-worker
+    env_file:
+      - .env
+    volumes:
+      - json_backup:/backup/json_backup
+      - sql_backup:/backup/sql_backup
+      - logs:/logs
+    restart: always
+
+volumes:
+  json_backup:
+  sql_backup:
+  logs:
